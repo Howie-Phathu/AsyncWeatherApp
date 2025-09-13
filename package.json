@@ -1,0 +1,27 @@
+{
+  "name": "async-weather-news-dash",
+  "version": "1.0.0",
+  "description": "Async Weather & News Dashboard demonstrating callbacks, promises, and async/await",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "callback": "npm run build && node dist/callbackVersion.js",
+    "promise": "npm run build && node dist/promiseVersion.js",
+    "async": "npm run build && node dist/asyncAwaitVersion.js",
+    "dev": "tsc --watch",
+    "clean": "rimraf dist",
+    "demo": "npm run start"
+  },
+  "keywords": ["async", "weather", "news", "callbacks", "promises", "async-await"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "rimraf": "^5.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
